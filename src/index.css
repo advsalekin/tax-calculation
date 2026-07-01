@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom global tweaks */
+body {
+  font-family: var(--font-sans);
+  background-color: #fcfdfd;
+}
+
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  #tax-ai-assistant, #tab-navigation, #slab-viewer, #app-header-block, #footer-credit {
+    display: none !important;
+  }
+  #tax-calculator-main {
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+  }
+  #tax-calculator-main > div:first-child {
+    display: none !important;
+  }
+  #tax-receipt {
+    background-color: white !important;
+    color: black !important;
+    border: none !important;
+    box-shadow: none !important;
+    position: static !important;
+    width: 100% !important;
+  }
+  #tax-receipt * {
+    color: black !important;
+  }
+}
+

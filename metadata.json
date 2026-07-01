@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Tax Calculator",
+  "description": "Interactive individual income tax calculator for Bangladesh with real-time bracket updates and automated salary deduction exemptions as per Income Tax Act 2023.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
